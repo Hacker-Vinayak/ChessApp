@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "2VlZfL2OkWZV1Ohf8O9TqsJ0OMj3JHgrrfEn3TArZ6c=",
+  "Source": "Chess.Api",
+  "BasePath": "_content/Chess.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Chess.Runner/1.0.0": {
+        "dependencies": {
+          "Chess.Core": "1.0.0"
+        },
+        "runtime": {
+          "Chess.Runner.dll": {}
+        }
+      },
+      "Chess.Core/1.0.0": {
+        "runtime": {
+          "Chess.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Chess.Runner/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Chess.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
